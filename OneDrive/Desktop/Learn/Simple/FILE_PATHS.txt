@@ -1,0 +1,39 @@
+Full Paths for Gold Jewellery Calculator Distribution
+=====================================================
+
+DISTRIBUTION PACKAGE (Ready to Share):
+-------------------------------------
+C:\Users\saura\OneDrive\Desktop\Learn\Simple\GoldCalculator_v1.0.0_Windows.zip
+
+This is the ZIP file you can share with users.
+
+
+BUILT APPLICATION FILES:
+-------------------------
+Main Executable:
+C:\Users\saura\OneDrive\Desktop\Learn\Simple\build\windows\x64\runner\Release\simple_app.exe
+
+Release Folder (contains all files):
+C:\Users\saura\Desktop\Learn\Simple\build\windows\x64\runner\Release\
+
+All files in Release folder:
+- C:\Users\saura\OneDrive\Desktop\Learn\Simple\build\windows\x64\runner\Release\simple_app.exe
+- C:\Users\saura\OneDrive\Desktop\Learn\Simple\build\windows\x64\runner\Release\flutter_windows.dll
+- C:\Users\saura\OneDrive\Desktop\Learn\Simple\build\windows\x64\runner\Release\share_plus_plugin.dll
+- C:\Users\saura\OneDrive\Desktop\Learn\Simple\build\windows\x64\runner\Release\url_launcher_windows_plugin.dll
+- C:\Users\saura\OneDrive\Desktop\Learn\Simple\build\windows\x64\runner\Release\data\ (folder with assets)
+
+
+PROJECT ROOT:
+-------------
+C:\Users\saura\OneDrive\Desktop\Learn\Simple\
+
+
+QUICK COPY:
+-----------
+Distribution ZIP:
+C:\Users\saura\OneDrive\Desktop\Learn\Simple\GoldCalculator_v1.0.0_Windows.zip
+
+Executable:
+C:\Users\saura\OneDrive\Desktop\Learn\Simple\build\windows\x64\runner\Release\simple_app.exe
+
